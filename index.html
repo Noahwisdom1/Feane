@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid px-5">
+            <a class="navbar-brand" href="#">Feane</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse gap-3" id="nav">
+
+                <!-- Text links -->
+                <ul class="navbar-nav ms-auto gap-4">
+                    <li class="nav-item"><a class="nav-link active text-warning" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">MENU</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">BOOK TABLE</a></li>
+                </ul>
+
+                <!-- Icons -->
+                <ul class="navbar-nav align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fa fa-user"></i></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fa fa-shopping-cart"></i></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fa fa-search"></i></a></li>
+                </ul>
+
+                <!-- Button -->
+                <a href="#" class="btn btn-warning rounded-pill ms-3 text-white">
+                    Order Online
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+    <img id="cover_img" src="imgfeane/hero-bg.jpg" class="img-fluid hero-img" alt="Burger">
+
+    <section class="text-white py-5 hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-6 mt-5">
+                    <h1 style="font-family: 'Pacifico' cursive;">Fast Food Restaurant</h1>
+                    <p class="mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae fuga, consequatur eos maxime
+                        et fugiat placeat repellat inventore, adipisci natus veritatis non quo architecto minima
+                        praesentium necessitatibus odit cum laborum!
+                    </p>
+                    <button class="btn btn-warning text-white px-4 py-2 rounded-pill">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offer-section py-5 bg-white">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Tasty Thursdays -->
+                <div class="col-md-6">
+                    <div class="offer-card d-flex align-items-center">
+                        <div class="offer-img">
+                            <img src="imgfeane/o1.jpg" alt="Burger" class="img-fluid rounded-pill">
+                        </div>
+                        <div class="offer-text text-white ms-4">
+                            <h5>Tasty Thursdays</h5>
+                            <h2>20% <span>Off</span> </h2>
+                            <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill mt-3">
+                                Order Now <i class="fa fa-shopping-cart"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Days -->
+                <div class="col-md-6">
+                    <div class="offer-card d-flex align-items-center">
+                        <div class="offer-img">
+                            <img src="imgfeane/o2.jpg" alt="Pizza" class="img-fluid rounded-pill">
+                        </div>
+                        <div class="offer-text text-white ms-4">
+                            <h5>Pizza Days</h5>
+                            <h2>15% <span>Off</span></h2>
+                            <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill mt-3">
+                                Order Now <i class="fa fa-shopping-cart"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section py-5">
+        <div class="container">
+
+            <!-- Title -->
+            <div class="row">
+                <div class="col text-center mb-4">
+                    <h3 class="menu-title">Our Menu</h3>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="row mb-4">
+                <div class="col text-center">
+                    <ul class="menu-filters list-inline">
+                        <li class="list-inline-item active">All</li>
+                        <li class="list-inline-item">Burger</li>
+                        <li class="list-inline-item">Pizza</li>
+                        <li class="list-inline-item">Pasta</li>
+                        <li class="list-inline-item">Fries</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Menu Cards -->
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f1.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Pizza</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$20</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f2.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Burger</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$15</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f3.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Pizza</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$17</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f4.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Pasta</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$18</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f5.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>French Fries</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$10</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f6.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Pizza</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$15</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f7.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Tasty Burgers</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$12</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f8.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Tasty Burgers</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$14</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card shadow">
+                        <div class="img-container">
+                            <img src="imgfeane/f9.png" alt="Pizza" class="mx-auto d-block" width="200px">
+                        </div>
+                        <div class="menu-info">
+                            <h5>Delicious Pasta</h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus eveniet libero
+                                repellendus. Sunt repellat veritatis omnis repudiandae harum quo ipsa!</p>
+                            <div class="menu-footer">
+                                <span class="price">$10</span>
+
+                                <a href="#" class="cart-btn">
+                                    <i class="fa fa-shopping-cart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-12 text-center">
+                    <a href="#" class="btn view-more-btn">VIEW MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-6 mb-4 mb md-0">
+                    <img src="imgfeane/about-img.png" alt="Burger" class="img-fluid w-75">
+                </div>
+
+                <div class="col-md-6 text-white">
+                    <h2 class="about-tite">We are Feane</h2>
+                    <p>
+                        There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                        alteration in some form, by injected humour, or randomised words which don't look even slightly
+                        believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't
+                        anything embarrassing hidden in the middle of text. All
+                    </p>
+                    <a href="#" class="btn btn-warning rounded-pill text-white px-5 mt-3">Read More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="book-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="book-title">Book A Table</h2>
+
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Your Name">
+                        <input type="text" class="form-control mb-3" placeholder="Phone Number">
+                        <input type="email" class="form-control mb-3" placeholder="Your Email">
+
+                        <select class="form-control mb-3">
+                            <option>How many persons?</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4+</option>
+                        </select>
+
+                        <input type="date" class="form-control mb-4">
+                        <button class="btn btn-warning text-white px-4 py-2 rounded-pill">
+                            Book Now
+                        </button>
+                    </form>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="map-box">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7880.253915305448!2d7.4850843!3d9.0521825!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e745f4cd62fd9%3A0x53bd17b4a20ea12b!2sAbuja%2C%20Federal%20Capital%20Territory!5e0!3m2!1sen!2sng!4v1767604799523!5m2!1sen!2sng"
+                            width="100%" height="400" style="border:0;" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="Testimonies-section">
+        <div class="container py-5">
+
+            <h2 class=" text-center mb-4" style="font-family: 'Pacifico', cursive; font-size: 30px;">
+                What Says Our Customers
+            </h2>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6">
+                    <div class="card" style="background: #1f2a38; color: #e6e6e6; border-radius: 12px; padding: 20px;">
+                        <p style="margin-bottom: 0; line-height: 1.5;">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate voluptatibus adipisci
+                            eligendi quam beatae aliquid itaque iusto autem consequuntur recusandae?
+                        </p>
+                        <div class="fw-bold mt-3">Mike Hamell</div>
+                        <div style="color: #cbd5e1;">magna aliqua</div>
+                    </div>
+                    <div class="d-flex justify-content-center mt-3" style="margin-top: -20px;">
+                        <img src="imgfeane/client2.jpg" alt="Avatar"
+                            style="width:90px; height:90px; border-radius:50%; border:6px solid #ffd24d;">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="card" style="background: #1f2a38; color: #e6e6e6; border-radius: 12px; padding: 20px;">
+                        <p style="margin-bottom: 0; line-height: 1.5;">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate voluptatibus adipisci
+                            eligendi quam beatae aliquid itaque iusto autem consequuntur recusandae?
+                        </p>
+                        <div class="fw-bold mt-3">Moana Michell</div>
+                        <div style="color: #cbd5e1;">magna aliqua</div>
+                    </div>
+                    <div class="d-flex justify-content-center mt-3" style="margin-top: -20px;">
+                        <img src="imgfeane/client1.jpg" alt="Avatar"
+                            style="width:90px; height:90px; border-radius:50%; border:6px solid #ffd24d;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white mt-5">
+        <div class="container py-5">
+            <div class="row text-center text-md-start align-items-center">
+
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h2 class="mb-3" style="font-family: 'Pacifico', cursive; font-size: 2rem;">
+                        Contact Us
+                    </h2>
+                    <p class="mb-1">
+                        <span class="d-block">
+                            <i class="fa fa-map-marker-alt me-2"></i>
+                            123 Street, Abuja, Nigeria
+                        </span>
+                    </p>
+                    <p class="mb-1">
+                        <span class="d-block">
+                            <i class="fa fa-phone me-2"></i>
+                            +01 1234567890
+                        </span>
+                    </p>
+                    <p class="mb-0">
+                        <span class="d-block">
+                            <i class="fa fa-envelope me-2"></i>
+                            demo@gmail.com
+                        </span>
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h2 class="mb-3" style="font-family: 'Pacifico', cursive; font-size: 2rem;">
+                        Feane
+                    </h2>
+                    <p class="mb-0" style="line-height: 1.5;">
+                        Necessary, making this the first true generator on the Internet. It uses a dictionary of over
+                        200 Latin words, combined with
+                    </p>
+
+                    <div class="d-flex justify-content-center gap-2 mt-3">
+                        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 mt-3 text-md-end">
+                    <h2 class="mb-3" style="font-family: 'Pacifico', cursive; font-weight: 200;">
+                        Opening Hours
+                    </h2>
+                    <p class="mb-1">
+                        Everday
+                    </p>
+                    <p class="mb-0">
+                        10:00 AM - 10:00 PM
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+        <hr class="border-light opacity-25 my-4">
+        <div class="text-center">
+            <p class="mb-1 small opacity-75"><i class="bi bi-c-circle"></i>2026 All Rights Reserved By Free Html
+                Templates</p>
+            <p class="mb-0 small opacity-75"><i class="bi bi-c-circle"></i>Distributed By ThemeWagon</p>
+            <p class="mb-0 small opacity-75"><i class="bi bi-c-circle"></i>Designed by Wizzy</p>
+        </div>
+
+
+    </footer>
+</body>
+
+</html>
